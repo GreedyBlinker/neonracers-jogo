@@ -1,0 +1,15 @@
+{
+ "versao": "v2026.12.19-0510",
+ "novidades": "Travão de mão com rotação mais suave e progressiva; clutch kick (clique depois do Espaço) passa a um burnout calmo de 3 s em que o carro vai agarrando aos poucos",
+ "sha256": "2fafb49cd4660b5a69c098a403fddbb45704d4588879f8190fbc900446e9ccb9",
+ "partes": [
+  {
+   "nome": "jogo.zip.000",
+   "tamanho": 94371840
+  },
+  {
+   "nome": "jogo.zip.001",
+   "tamanho": 41794062
+  }
+ ]
+}
