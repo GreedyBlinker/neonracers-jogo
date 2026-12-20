@@ -1,0 +1,15 @@
+{
+ "versao": "v2026.12.20-0419",
+ "novidades": "Flick: tens 1,15 s depois de trocar de lado e o drift só entra com o carro já apoiado na curva. Clutch kick: largar o botão do rato depois do push to drift e dar um clique rápido em 1,2 s faz o burnout de 3 s até agarrar",
+ "sha256": "182c7ab1a9038264f36a3f451a1b967448d36c5d30e041ddb5a1a97714d1a1c9",
+ "partes": [
+  {
+   "nome": "jogo.zip.000",
+   "tamanho": 94371840
+  },
+  {
+   "nome": "jogo.zip.001",
+   "tamanho": 41795774
+  }
+ ]
+}
