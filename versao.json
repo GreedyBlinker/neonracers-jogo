@@ -1,7 +1,7 @@
 {
- "versao": "v2026.12.21-2201",
- "novidades": "Corrigido o tremor da camara: a camara deixou de abanar a 17 vezes por segundo; agora o tremor e muito mais leve, suave e com limite. Pisos ja nao trocam de um frame para o outro nas bordas da estrada. F7 liga/desliga o tremor do piso; consola: tremor (diagnostico), tremor off / tremor on.",
- "sha256": "b9fb319a266b02c8434cba30ea1150797a6f7c047ff0d878b029644a73775a09",
+ "versao": "v2026.12.21-2350",
+ "novidades": "Física nova estilo Forza: a caixa de velocidades e o binário mandam na aceleração (rodas a patinar a sair das curvas, travão-motor), tração à frente/atrás/integral e diferenciais diferentes, peso que passa de roda para roda, apoio aerodinâmico no Civic, EVO-X e M3. Batidas de lado fazem o carro rodar. Dano opcional (Esc > Opções > Dano dos carros; R repara). Backspace volta atrás no tempo (até 10 s). Kit de drift na garagem (O): Montado ou Sem kit.",
+ "sha256": "fed5364f5d4947dc8201c26bbccb39eca751591640886b8ac3207c8e3e7a6aa5",
  "partes": [
   {
    "nome": "jogo.zip.000",
@@ -9,7 +9,7 @@
   },
   {
    "nome": "jogo.zip.001",
-   "tamanho": 41824771
+   "tamanho": 41843632
   }
  ]
 }
