@@ -1,7 +1,7 @@
 {
- "versao": "v2026.12.21-2016",
- "novidades": "Pisos: relva, terra, areia, lama, agua e calcada mudam a aderencia, a travagem e o drift, com po/relva/lama a sair das rodas. Nitro enche com drifts longos e near misses (aviso DRIFT +40% NITRO); comeca com 1 boost, F2 enche. Mais sensacao de velocidade: FOV e blur crescem a fundo e em estrada aberta, a camara treme um pouco com a velocidade e o piso. Consola: piso, recarga, afinar piso.relva.grip",
- "sha256": "28480ea6392562e4230ac773c2fe9725379c8507ff756566e5ef46f308d3f001",
+ "versao": "v2026.12.21-2201",
+ "novidades": "Corrigido o tremor da camara: a camara deixou de abanar a 17 vezes por segundo; agora o tremor e muito mais leve, suave e com limite. Pisos ja nao trocam de um frame para o outro nas bordas da estrada. F7 liga/desliga o tremor do piso; consola: tremor (diagnostico), tremor off / tremor on.",
+ "sha256": "b9fb319a266b02c8434cba30ea1150797a6f7c047ff0d878b029644a73775a09",
  "partes": [
   {
    "nome": "jogo.zip.000",
@@ -9,7 +9,7 @@
   },
   {
    "nome": "jogo.zip.001",
-   "tamanho": 41634768
+   "tamanho": 41824771
   }
  ]
 }
