@@ -1,4 +1,4 @@
 # NEON RACERS — versões do jogo
 
-Este repositório só guarda o jogo pronto a jogar, para o launcher. Versão atual: **v2026.12.21-2350**.
+Este repositório só guarda o jogo pronto a jogar, para o launcher. Versão atual: **v2026.12.22-0120**.
 Para jogar, descarrega o launcher e abre `Jogar NEON RACERS.bat`.
