@@ -1,15 +1,9 @@
 {
-  "versao": "v2026.12.22-0213",
-  "novidades": "Troca de lado no drift sem esticão (sem 'reentrar' no drift); travão de mão começa a rodar com balanço e, ao largar muito de lado, desliza até alinhar em vez de agarrar de repente.",
-  "sha256": "284df29981931c2a5cec6fda0a601e30c2e263ea126aa3984819523fcf102e8c",
+  "versao": "v2026.12.23-0617",
+  "novidades": "Física nova (Etapa 1): travão de mão com física dos pneus (arranca suave, roda pela frente, contra-brecar manda, sem pião, agarra aos poucos ao largar); clique rápido do rato já não lança o carro para o lado; a chuva molha a estrada a sério (menos aderência e travagem, aquaplanagem com poças); gravilha nas montanhas; turbo com atraso; travões repartidos como no carro real.",
+  "sha256": "cd391d7e714711145bc34e83b688ab429940d4ad9b3f87df94853d6d1097cd1d",
   "partes": [
-    {
-      "nome": "jogo.zip.000",
-      "tamanho": 94371840
-    },
-    {
-      "nome": "jogo.zip.001",
-      "tamanho": 41844949
-    }
+    "jogo.zip.000",
+    "jogo.zip.001"
   ]
 }
