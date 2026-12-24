@@ -1,7 +1,7 @@
 {
-  "versao": "v2026.12.24-0306",
-  "novidades": "Modo normal: virar para um lado e logo para o outro já não 'ajeita' a meio, o balanço passa o centro de uma vez. Drift e push to drift: trocar de lado é um pêndulo contínuo, passar pelos 0° já não acaba o drift. Relva: desliza aos poucos, perde velocidade de lado e tem mais inércia (já não parece gelo).",
-  "sha256": "b2be7272757efd7add6fe4105a7dc2b13991ade3a5468f229389559b631ad976",
+  "versao": "v2026.12.24-0417",
+  "novidades": "Modo normal: inversão A→D sem wobble (carroçaria sem ressalto a meio). Push to drift: com o botão carregado o drift nunca acaba ao passar pelo meio, só ao largar; escorrega menos. Relva e terra/gravilha com som próprio.",
+  "sha256": "0902f5d13dbdd3577d04078d02da10e7ff47b50cab89c3b5432df25cf4eb4f8c",
   "partes": [
     "jogo.zip.000",
     "jogo.zip.001"
