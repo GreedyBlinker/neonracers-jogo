@@ -1,7 +1,7 @@
 {
-  "versao": "v2026.12.24-0417",
-  "novidades": "Modo normal: inversão A→D sem wobble (carroçaria sem ressalto a meio). Push to drift: com o botão carregado o drift nunca acaba ao passar pelo meio, só ao largar; escorrega menos. Relva e terra/gravilha com som próprio.",
-  "sha256": "0902f5d13dbdd3577d04078d02da10e7ff47b50cab89c3b5432df25cf4eb4f8c",
+  "versao": "v2026.12.26-0049",
+  "novidades": "Modo normal: a carroçaria inclina mais depressa ao entrar na curva, faz um pequeno pico e assenta (menos efeito tábua), sem balançar ao trocar de lado. Afinável na consola F12: valores carrocaria.",
+  "sha256": "5541e1996d8116c747e43f2993bf4ffb418a8c97511842206a8a81beb585efe1",
   "partes": [
     "jogo.zip.000",
     "jogo.zip.001"
