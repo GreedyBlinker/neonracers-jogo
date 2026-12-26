@@ -1,7 +1,7 @@
 {
-  "versao": "v2026.12.26-0049",
-  "novidades": "Modo normal: a carroçaria inclina mais depressa ao entrar na curva, faz um pequeno pico e assenta (menos efeito tábua), sem balançar ao trocar de lado. Afinável na consola F12: valores carrocaria.",
-  "sha256": "5541e1996d8116c747e43f2993bf4ffb418a8c97511842206a8a81beb585efe1",
+  "versao": "v2026.12.26-0136",
+  "novidades": "Modo normal: ao inverter a direção a carroçaria larga o lado antigo mais depressa (menos sensação de o peso mandar). F6 mostra agora o estado do flick (a balançar / PRONTO / devagar demais / não conta no modo drift).",
+  "sha256": "e9c2da6e2ac9b8e4ae51d323126b83c5e04455052f7941431cb97a3ac7711bca",
   "partes": [
     "jogo.zip.000",
     "jogo.zip.001"
